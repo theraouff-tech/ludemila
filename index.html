@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Valentine’s Day ❤️</title>
+  <style>
+    :root{
+      --bg1:#0b0b14;
+      --bg2:#1a0f2e;
+      --card:#121223cc;
+      --text:#f7f4ff;
+      --muted:#cfc7ff;
+      --accent:#ff4d8d;
+      --accent2:#ffcc70;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      color:var(--text);
+      background: radial-gradient(1200px 800px at 20% 10%, #2a1650 0%, transparent 55%),
+                  radial-gradient(900px 700px at 90% 25%, #3a0e2a 0%, transparent 55%),
+                  linear-gradient(160deg, var(--bg1), var(--bg2));
+      overflow-x:hidden;
+    }
+    .wrap{
+      max-width:980px;
+      margin:0 auto;
+      padding:28px 18px 80px;
+      position:relative;
+    }
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      margin:10px 0 18px;
+    }
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:10px 14px;
+      border:1px solid #ffffff1e;
+      border-radius:999px;
+      background:#ffffff0f;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 10px 30px #00000040;
+      user-select:none;
+    }
+    .dot{width:10px;height:10px;border-radius:999px;background:var(--accent); box-shadow:0 0 20px var(--accent)}
+    .title{
+      display:grid;
+      gap:10px;
+      margin:30px 0 26px;
+      text-align:left;
+    }
+    h1{
+      margin:0;
+      font-size: clamp(34px, 4.5vw, 58px);
+      line-height:1.02;
+      letter-spacing:-0.02em;
+    }
+    h1 span{
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      text-shadow:none;
+    }
+    .subtitle{
+      margin:0;
+      max-width:64ch;
+      color:var(--muted);
+      font-size: clamp(14px, 2.2vw, 18px);
+      line-height:1.5;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap:16px;
+      align-items:stretch;
+    }
+    @media (max-width: 860px){
+      .grid{grid-template-columns:1fr}
+      header{flex-direction:column; align-items:flex-start}
+    }
+    .card{
+      border:1px solid #ffffff1a;
+      border-radius:18px;
+      background:var(--card);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 16px 40px #00000055;
+      padding:18px;
+      position:relative;
+      overflow:hidden;
+    }
+    .card::before{
+      content:"";
+      position:absolute;
+      inset:-120px -120px auto auto;
+      width:260px;height:260px;
+      background:radial-gradient(circle at 30% 30%, #ff4d8d80, transparent 60%);
+      transform: rotate(20deg);
+      filter: blur(2px);
+      pointer-events:none;
+    }
+    .sectionTitle{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      margin:0 0 10px;
+      font-weight:700;
+      letter-spacing:0.01em;
+    }
+    .pill{
+      font-size:12px;
+      color: #fff;
+      background:#ffffff14;
+      border:1px solid #ffffff1f;
+      padding:6px 10px;
+      border-radius:999px;
+      user-select:none;
+    }
+    .message{
+      margin:0;
+      color:var(--text);
+      line-height:1.65;
+      font-size:16px;
+    }
+    .message b{color:#fff}
+    .divider{
+      height:1px;
+      background:#ffffff1a;
+      margin:14px 0;
+    }
+    .btns{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:14px;
+    }
+    button{
+      border:0;
+      cursor:pointer;
+      padding:12px 14px;
+      border-radius:12px;
+      font-weight:700;
+      color:#140814;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      box-shadow: 0 14px 30px #ff4d8d33;
+      transition: transform .12s ease, filter .12s ease;
+    }
+    button.secondary{
+      color:var(--text);
+      background:#ffffff12;
+      border:1px solid #ffffff24;
+      box-shadow:none;
+    }
+    button:hover{transform: translateY(-1px); filter: brightness(1.05);}
+    button:active{transform: translateY(0px); filter: brightness(0.98);}
+    .little{
+      font-size:12px;
+      color:var(--muted);
+      margin-top:10px;
+      line-height:1.45;
+    }
+    .quote{
+      font-size:15px;
+      color:var(--muted);
+      line-height:1.6;
+      margin:0;
+    }
+    .heart{
+      position:absolute;
+      font-size:18px;
+      animation: floatUp linear forwards;
+      opacity:0.9;
+      filter: drop-shadow(0 6px 10px #00000055);
+      user-select:none;
+      pointer-events:none;
+    }
+    @keyframes floatUp{
+      from{ transform: translateY(0) scale(1); opacity:0.95;}
+      to{ transform: translateY(-220px) scale(1.25); opacity:0;}
+    }
+    .footer{
+      margin-top:18px;
+      color:#ffffff9f;
+      font-size:12px;
+    }
+    a{color:#ffd1e0}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">
+        <div class="dot"></div>
+        <div><b>Valentine Mode</b> — activated</div>
+      </div>
+      <div class="badge" id="dateBadge"></div>
+    </header>
+
+    <div class="title">
+      <h1>For <span id="wifeName">Ludemila</span> ❤️</h1>
+      <p class="subtitle">
+        A tiny page to remind you how loved you are — today and every day.
+      </p>
+    </div>
+
+    <div class="grid">
+      <section class="card">
+        <div class="sectionTitle">
+          <div>My message to you</div>
+          <div class="pill">Tap the buttons ✨</div>
+        </div>
+
+        <p class="message" id="msg">
+          My Wifey, <b id="wifeNameInline">Ludemila</b>…<br/>
+          I’m grateful for your heart, your love, your beauty, your patience.
+          Thank you for being my safe place and my favorite person for 7 years.
+          <br/><br/>
+          Today I just want you to know one thing: <b>I choose you — always.</b>
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="btns">
+          <button onclick="burstHearts()">Send hearts</button>
+          <button class="secondary" onclick="newLine()">Add a sweet line</button>
+          <button class="secondary" onclick="copyLink()">Copy this page text</button>
+        </div>
+
+        <p class="little">
+          Ps: I made all this as a creative way to say happy 7 years and Valentine's Day ❤️ 
+I hope this can make you a little happier, and I truly hope you can forgive me for the stupid things I did this week that hurt you ❤️
+      </section>
+
+      <aside class="card">
+        <div class="sectionTitle">
+          <div>Little promises</div>
+          <div class="pill">💍</div>
+        </div>
+        <p class="quote" id="promises">
+          • More listening, less rushing ❤️<br/>
+          • More “we” than “me” ❤️<br/>
+          • Less fights , more laughs, more us ❤️<br/>
+          • Always trying to make my baby happy ❤️
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="sectionTitle">
+          <div>One last thing</div>
+          <div class="pill">💌</div>
+        </div>
+        <p class="quote">
+          If you’re reading this, it means I’m thinking of you right now.
+          Close your eyes for 3 seconds… and consider that a kiss 😘.
+        </p>
+
+        <div class="footer">
+          Made with ❤️ by your Hubby.
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    // Set date badge
+    const d = new Date();
+    const opts = { weekday:'long', year:'numeric', month:'long', day:'numeric' };
+    document.getElementById("dateBadge").textContent = d.toLocaleDateString(undefined, opts);
+
+    // Replace name in multiple places
+    const NAME = "Ludemila"; // <-- Replace this
+    document.getElementById("wifeName").textContent = NAME;
+    document.getElementById("wifeNameInline").textContent = NAME;
+
+    const sweetLines = [
+      "You make my world feel like home.",
+      "I’m proud of you Ludemila and proud to be yours.",
+      "You’re my favorite blessing.",
+      "Your smile is my weakness (and my therapy).",
+      "I love you more than yesterday and less than tomorrow.",
+      "I will love you forever.",
+      "You’re mine and always will be."
+
+    ];
+
+    function burstHearts(){
+      const count = 18;
+      for(let i=0;i<count;i++){
+        const h = document.createElement("div");
+        h.className = "heart";
+        h.textContent = Math.random() > 0.25 ? "❤️" : "💖";
+        h.style.left = (10 + Math.random()*80) + "vw";
+        h.style.bottom = (10 + Math.random()*20) + "px";
+        h.style.animationDuration = (1.2 + Math.random()*1.2) + "s";
+        h.style.fontSize = (16 + Math.random()*18) + "px";
+        document.body.appendChild(h);
+        setTimeout(()=>h.remove(), 2600);
+      }
+    }
+
+    function newLine(){
+      const msg = document.getElementById("msg");
+      const line = sweetLines[Math.floor(Math.random()*sweetLines.length)];
+      msg.innerHTML += "<br/>• " + line;
+      burstHearts();
+    }
+
+    function copyLink(){
+      const text = document.querySelector(".wrap").innerText;
+      navigator.clipboard.writeText(text).then(()=>{
+        alert("Copied! Now you can paste it in a message 💌");
+      }).catch(()=>{
+        alert("Couldn’t copy automatically — you can select and copy manually.");
+      });
+    }
+  </script>
+</body>
+</html>
